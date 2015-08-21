@@ -1,0 +1,1 @@
+Explain the `template` key, how to create a template, and how to override parts of a template.
