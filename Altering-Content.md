@@ -1,0 +1,1 @@
+Explain the basics of using `drupal_alter` to modify the content of a field.
