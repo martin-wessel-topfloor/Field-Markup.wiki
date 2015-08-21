@@ -1,0 +1,1 @@
+Explain how to use placeholders like `#merge#` and `#field-id`.
