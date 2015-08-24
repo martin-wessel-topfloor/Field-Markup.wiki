@@ -66,4 +66,6 @@ Which would generate markup like this:
 
 # Using Templates
 
+# Complex markup structures
+
 Be sure to introduce targets, placeholders, control values but use the other wiki pages to go into greater detail.
