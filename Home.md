@@ -8,12 +8,12 @@ If you need to target a specific instance of a field, either when it's used for 
 
 If you need to remove markup from a field or hide the label, see the [Using Control Values](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Control-Values) page.
 
-# Using Templates
+If you're using the same settings over and over again, check out how to [Use Templates](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Templates)
 
-# Complex markup structures
+If your markup needs go beyond Outer, Title, Inner and Item wrappers, check out how to [Nest Wrappers](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Nesting-wrappers) 
 
-# Adding content
+Sometimes you need to add some extra text or markup to the field, and [Adding Content](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Adding-Content) might work for you.
 
-# Altering field content
+And sometimes you need to format the content of the field during output.  If so, check out [Altering Content](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Altering-Content).
 
 
