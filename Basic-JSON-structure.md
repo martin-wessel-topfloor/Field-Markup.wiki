@@ -57,6 +57,41 @@ Which would generate markup like this:
 ```
 
 # IDs, Classes, and Attributes
+Simply adding HTML markup wouldn't be too useful if it wasn't possible to add IDs, classes, or attributes.  Fortunately it's possible to do so by adding specific keys to the JSON structure:
+
+```json
+"field-name" : {
+  "outer-wrapper" : {
+    "markup"  : "div",
+    "id"      : "field-id",
+    "class" : "first-class second-class"
+  },
+  "title-wrapper" : {
+    "markup"  : "h1",
+    "class" : "field-title"
+  },
+  "inner-wrapper" : {
+    "markup" : "ul"
+  },
+  "item-wrapper" : {
+    "markup"     : "li",
+    "attributes" : "data-attribute=\"value\""
+  }
+}
+```
+Which would generate markup like this:
+
+```html
+<div id="field-id" class="first-class second-class">
+  <h1 class="field-title">Field title</h1>
+  <ul>
+    <li data-attribute="value">First field value</li>
+    <li data-attribute="value">Second field value</li>
+  </ul>
+</div>
+```
+
+Note the \" structure in the `item-wrapper`.  This allows quotations to be embedded inside JSON strings.
 
 ## Using placeholders or merge codes
 
