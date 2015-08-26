@@ -99,7 +99,44 @@ Note the `\"` structure in the `item-wrapper`.  This allows quotations to be emb
 
 **`attributes`** - The value will be inserted into the markup without any additional processing.  Note that double quotations must be escaped using `\"` to form valid HTML.  Using `"attributes" : "data-show-value=\"variable value\""` will insert `data-show-value="variable value"` into the markup.  The `attribute` key can be used to insert any HTML attribute or combination of attributes into the markup.  While not recommended (inline styles are generally discouraged), `"attribute" : "style=\"color:red;\" target=\"_blank\""` is a valid value and would result in `style="color:red;" target="_blank"` being inserted into the markup.
 
-## Using placeholders or merge codes
+## Using placeholders
+
+The markup discussed so far is hard coded, in the sense that the output will always be the same.  It is possible to provide field-specific values using placeholder codes. The two most common are `#fieldid#` and `#merge#`.
+
+So giving a JSON structure like this:
+
+```json
+"field-name" : {
+  "outer-wrapper" : {
+    "markup" : "div",
+    "id"     : "#fieldid#",
+    "class"  : "#merge#"
+  },
+  "title-wrapper" : {
+    "markup" : "h1"
+  },
+  "inner-wrapper" : {
+    "markup" : "ul"
+  },
+  "item-wrapper" : {
+    "markup" : "li"
+  }
+}
+```
+Would generate markup like this:
+
+```html
+<div id="field-machine-name" class="field-class another-field-class">
+  <h1>Field title</h1>
+  <ul>
+    <li>First field value</li>
+    <li>Second field value</li>
+  </ul>
+</div>
+```
+
+
+Get more information about [placeholders](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Placeholders)
 
 # Targeting specific field instances
 
