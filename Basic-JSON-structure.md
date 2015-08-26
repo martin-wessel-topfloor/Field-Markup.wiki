@@ -126,7 +126,7 @@ So giving a JSON structure like this:
 Would generate markup like this:
 
 ```html
-<div id="field-machine-name" class="field-class another-field-class">
+<div id="field-name" class="field-class another-field-class">
   <h1>Field title</h1>
   <ul>
     <li>First field value</li>
@@ -134,9 +134,9 @@ Would generate markup like this:
   </ul>
 </div>
 ```
+Assuming that the machine name of the field being displayed was `field-name` and that other Drupal modules had added classes of `field-class` and `another-field-class`.
 
-
-Get more information about [placeholders](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Placeholders)
+There are a number of other placehoders available, get more information about [placeholders](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Placeholders).
 
 # Targeting specific field instances
 
