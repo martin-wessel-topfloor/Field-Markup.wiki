@@ -91,7 +91,13 @@ Which would generate markup like this:
 </div>
 ```
 
-Note the \" structure in the `item-wrapper`.  This allows quotations to be embedded inside JSON strings.
+Note the `\"` structure in the `item-wrapper`.  This allows quotations to be embedded inside JSON strings.  While there are a number of available keys, those relating to markup are:
+
+**`id`** - The value will be used as the ID of the field.  Using `"id" : "any-id"` results in `id="any-id"` being inserted into the markup.
+
+**`class`** - The value will be used as the classes for the field.  Multiple classes must be separated by a space, just like HTML markup.  This value will be automatically converted to an array if the field formatting requires that format.  Using `"class" : "class-one class-two"` results in `class="class-one class-two"` being inserted into the markup.
+
+**`attributes`** - The value will be inserted into the markup without any additional processing.  Note that double quotations must be escaped using `\"` to form valid HTML.  Using `"attributes" : "data-show-value=\"variable value\""` will insert `data-show-value="variable value"` into the markup.  The `attribute` key can be used to insert any HTML attribute or combination of attributes into the markup.  While not recommended (inline styles are generally discouraged), `"attribute" : "style=\"color:red;\" target=\"_blank\""` is a valid value and would result in `style="color:red;" target="_blank"` being inserted into the markup.
 
 ## Using placeholders or merge codes
 
