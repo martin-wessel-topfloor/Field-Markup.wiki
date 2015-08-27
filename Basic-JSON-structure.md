@@ -136,13 +136,15 @@ Would generate markup like this:
 ```
 Assuming that the machine name of the field being displayed was `field-name` and that other Drupal modules had added classes of `field-class` and `another-field-class`.
 
-There are a number of other placehoders available, get more information about [placeholders](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Placeholders).
-
-# Targeting specific field instances
+There are a number of other placeholders available, get more information on the  [Using Placeholders](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Placeholders) page.
 
 # Overriding output (control values)
 
+Learn more about using control values on the [Using Control Values](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Control-Values) page.
+
 # Using Templates
+
+# Targeting specific field instances
 
 # Complex markup structures
 
