@@ -63,3 +63,4 @@ And the following markup for the node with five items:
 # Notes
 * Placeholders that are only usable in `item-wrapper` are designed to work with fields that allow multiple values, although they will work with single value fields.
 * It is valid to use a placeholder in conjunction with defined values.  So `"class" : "field-item-#delta#` would render as `class="field-item-1"` for the first item and `class="field-item-2"` for the second. 
+* Using a placeholder where it is not allowed or usable will result in the code being ignored.  So `"id" : "#firstlast#"` would render as `id="#firstlast#"` in the markup.
