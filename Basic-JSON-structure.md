@@ -140,6 +140,32 @@ There are a number of other placeholders available, get more information on the 
 
 # Overriding output (control values)
 
+The Field Markup module provides two values for the `markup` key that control markup: `#none#` and `#hide#`.  `#none#` is a general purpose value that suppresses markup generation while leaving content, while `#hide#` applies only to the `wrapper-title` `markup` and removes both the markup and the title text.  Given the following JSON: 
+
+```json
+"field-name" : {
+  "outer-wrapper" : {
+    "markup" : "#none#"
+  },
+  "title-wrapper" : {
+    "markup" : "#hide#"
+  },
+  "inner-wrapper" : {
+    "markup" : "#none"
+  },
+  "item-wrapper" : {
+    "markup" : "p"
+  }
+}
+```
+
+This markup would be generated:
+
+```html
+<p>First field value</p>
+<p>Second field value</p>
+```
+
 Learn more about using control values on the [Using Control Values](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Control-Values) page.
 
 # Using Templates
