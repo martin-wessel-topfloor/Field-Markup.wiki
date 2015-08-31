@@ -1,1 +1,41 @@
-Templates are extremely versatile ways to set up JSON structures that can be used for many field definitions.  While any field definition can be used as a template, the convention is to surround the template name with hashes and then call it as needed.
+The `template` key will take the field definition given in the value and use it as the base JSON for the current field.  A template can be anything from a full definition including all wrappers to just a single wrapper, but there can only be one template per "level". That is, a field definition can have a template, but a different template can be used if a target key such as `bundle` (soon to be `content-type`) or `view-mode` is used (see [Using Target keys](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Target-keys) for more information).
+
+Using templates involved creating the template and then calling it for a field.  While it is possible to use an existing field definition as a template, the convention is to create a separate definition using hashes to surround the template name.  This follows the convention of using hashes to mark control values and placeholders.
+
+So a simple template  could look something like this:
+
+```json
+"#unordered-list#" : {
+  "outer-wrapper" : {
+    "markup" : "div"
+  },
+  "title-wrapper" : {
+    "markup" : "h1"
+  },
+  "inner-wrapper" : {
+    "markup" : "ul"
+  },
+  "item-wrapper" : {
+    "markup" : "li"
+  }
+},
+
+"field-name" {
+  "template" : "#unordered-list#"
+}
+```
+
+Which would generate markup like this:
+
+```html
+<div>
+  <h1>Field title</h1>
+  <ul>
+    <li>First field value</li>
+    <li>Second field value</li>
+  </ul>
+</div>
+```
+
+Note that while not included for brevity, control values or placeholders are valid in templates as well.
+
