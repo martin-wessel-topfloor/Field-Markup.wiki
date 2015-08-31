@@ -59,7 +59,7 @@ While templates can be used to set all the field settings, it is also possible t
 },
 
 "field-name" {
-  "template" : "#unordered-list#"
+  "template" : "#unordered-list#",
   "title-wrapper" : {
     "markup" : "#hide#"
   }
