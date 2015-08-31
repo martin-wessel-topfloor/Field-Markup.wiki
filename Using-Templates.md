@@ -1,1 +1,1 @@
-Explain the `template` key, how to create a template, and how to override parts of a template.
+Templates are extremely versatile ways to set up JSON structures that can be used for many field definitions.  While any field definition can be used as a template, the convention is to surround the template name with hashes and then call it as needed.
