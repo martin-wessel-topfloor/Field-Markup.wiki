@@ -170,6 +170,45 @@ Learn more about using control values on the [Using Control Values](https://gith
 
 # Using Templates
 
+The `template` key will take the field definition given in the value and use it as the base JSON for the current field.  A template can be anything from a full definition including all wrappers to just a single wrapper, and a specific field definition can override any theme settings.
+
+So a simple template  could look something like this:
+
+```json
+"#unordered-list#" : {
+  "outer-wrapper" : {
+    "markup" : "div"
+  },
+  "title-wrapper" : {
+    "markup" : "h1"
+  },
+  "inner-wrapper" : {
+    "markup" : "ul"
+  },
+  "item-wrapper" : {
+    "markup" : "li"
+  }
+},
+
+"field-name" {
+  "template" : "#unordered-list#"
+}
+```
+
+Which would generate markup like this:
+
+```html
+<div>
+  <h1>Field title</h1>
+  <ul>
+    <li>First field value</li>
+    <li>Second field value</li>
+  </ul>
+</div>
+```
+
+Learn more about using Templates on the [Using Templates](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Templates) page.
+
 # Targeting specific field instances
 
 # Complex markup structures
