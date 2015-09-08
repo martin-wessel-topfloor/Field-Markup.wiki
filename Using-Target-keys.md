@@ -2,6 +2,53 @@ The general JSON structure will apply the specified markup to every instance of 
 
 This is where Target keys come into play.  Within a field definition it is possible to use a special key to indicate a definition that should be used in that instance: `bundle:x` and `view-mode:x` where `x` is the machine name of the targeted bundle (aka content type) or view mode.
 
+So a field definition can look like this:
+
+```json
+"field-name" : {
+  "outer-wrapper" : {
+    "markup" : "div"
+  },
+  "title-wrapper" : {
+    "markup" : "h1"
+  },
+  "inner-wrapper" : {
+    "markup" : "ul"
+  },
+  "item-wrapper" : {
+    "markup" : "li"
+  },
+  "view-mode:full-content" : {
+    "outer-wrapper" : {
+      "markup" : "div"
+    },
+    "title-wrapper" : {
+      "markup" : "#hide#"
+    },
+    "inner-wrapper" : {
+      "markup" : "#none#"
+    },
+    "item-wrapper" : {
+      "markup" : "p"
+    }
+  },
+  "bundle:page" : {
+    "outer-wrapper" : {
+      "markup" : "#none#"
+    },
+    "title-wrapper" : {
+      "markup" : "#hide#"
+    },
+    "inner-wrapper" : {
+      "markup" : "p"
+    },
+    "item-wrapper" : {
+      "markup" : "span"
+    }
+  }
+}
+```
+
 # Notes
 * `bundle` will be renamed `content-type` in future releases of the field markup module
 * Both target keys will likely be changed to a more JSON structure: `"content-type: { "type-name" : { ... }}` and `"view-mode" : { "view-name" : { ... }}`
