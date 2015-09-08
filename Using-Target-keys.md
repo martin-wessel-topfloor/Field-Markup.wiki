@@ -49,6 +49,38 @@ So a field definition can look like this:
 }
 ```
 
+It should be noted that all control values and templates are supported, they are not used here for brevity.  However, given this field definition, the field `field-name` would be given the default markup:
+
+```html
+<div>
+  <h1>Field title</h1>
+  <ul>
+    <li>First field value</li>
+    <li>Second field value</li>
+  </ul>
+</div>
+```
+
+Except when it is used in the `full-content` view mode.  Then it would get this markup:
+
+```html
+<div>
+  <p>First field value</p>
+  <p>Second field value</p>
+</div>
+```
+
+However, if the current view mode is not `full-content` but the current bundle is `page`, the field would get the following markup:
+
+```html
+<p>
+  <span>First field value</span>
+  <span>Second field value</span>
+</p>
+```
+
+Note that unless nesting is used (explained below), the `bundle:x` target definition will overwrite the default, and the `view-mode:x` target definition will overwrite both the default and the `bundle:x` target definition.
+
 # Notes
 * `bundle` will be renamed `content-type` in future releases of the field markup module
 * Both target keys will likely be changed to a more JSON structure: `"content-type: { "type-name" : { ... }}` and `"view-mode" : { "view-name" : { ... }}`
