@@ -211,7 +211,13 @@ Learn more about using Templates on the [Using Templates](https://github.com/mar
 
 # Targeting specific field instances
 
+It is possible to target specific instances of a field depending on where it is displayed.  This is done using the `bundle:x` or `view-mode:x` keys, where `x` is the machine name of the targeted bundle (aka content type) or view mode.
+
+Learn more about using targets on the [Using Target keys](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Using-Target-keys) page.
+
 # Complex markup structures
+
+Learn more about using nested markup on the [Nesting wrappers](https://github.com/martin-wessel-topfloor/Field-Markup/wiki/Nesting-wrappers) page.
 
 # Adding content
 
